@@ -23,3 +23,20 @@ This repository was engineered using the **`aws-amplify`** core skill from the o
    - Integrated `@aws-amplifygen3/backend-client-js` (`createClient(backendUrl, publishableKey)`) in `src/amplifyBackend.ts` with Vite build-time `define` inlining (`vite.config.ts`) rather than calling `createClientFromEnv()` in browser code, with automatic zero-login edge fallback so anyone can test quoting immediately.
 4. **Guardrail Compliance (`what-not-to-do.md`):**
    - Kept secrets and environment variables out of `amplify.jsonc`, avoided hand-written IAM/CloudFormation/CDK templates, and excluded `.amplify/`, `amplify.local.json`, and `.secrets/` in `.gitignore`.
+
+## 3. Verified AWS Amplify Gen 3 Production Deployment Receipt
+
+Deployed directly from `amplify.jsonc` using the Amplify Gen 3 CLI (`aws-cli/2.44.4` in AWS CloudShell, region `eu-north-1`):
+
+```text
+aws amplifygen3 create --name kerflock
+aws amplifygen3 deploy -e production
+
+DeploymentID 7tmiecnqnf created in Environment production!
+  ✓ Built in 7.6s
+  ✓ Deployed in 1.6s
+  ✓ Deployment succeeded! (11s)
+  Visit:   https://kerflock.amplify.app
+```
+
+Verified `HTTP 200` on `https://kerflock.amplify.app` with Vite SPA asset delivery and client-side DXF/SVG/STL parsing active.

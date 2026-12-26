@@ -2,6 +2,7 @@
 
 Built for the **AWS Amplify your Ideas Competition** (`#commercial-potential`) using the **AWS Agent Toolkit `aws-amplify` skill** (`.agents/skills/aws-amplify/`, documented in [`docs/agent-toolkit-proof.md`](./docs/agent-toolkit-proof.md)).
 
+- **Live AWS Amplify Gen 3 Production App:** https://kerflock.amplify.app *(DeploymentID `7tmiecnqnf`, `eu-north-1`, built in `7.6s`, deployed in `1.6s`)*
 - **Demo Video (1:51, YouTube):** https://youtu.be/PvyITHlVh0I
 - **Agent Toolkit Skill Proof:** [`docs/agent-toolkit-proof.md`](./docs/agent-toolkit-proof.md)
 
