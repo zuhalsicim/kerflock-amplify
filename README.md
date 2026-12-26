@@ -2,6 +2,9 @@
 
 Built for the **AWS Amplify your Ideas Competition** (`#commercial-potential`) using the **AWS Agent Toolkit `aws-amplify` skill** (`.agents/skills/aws-amplify/`, documented in [`docs/agent-toolkit-proof.md`](./docs/agent-toolkit-proof.md)).
 
+- **Demo Video (1:51, YouTube):** https://youtu.be/PvyITHlVh0I
+- **Agent Toolkit Skill Proof:** [`docs/agent-toolkit-proof.md`](./docs/agent-toolkit-proof.md)
+
 ![KerfLock Blueprint, Guillotine Sheet Nesting & Margin-Floor Quoting](./docs/kerflock_cover.png)
 
 ![KerfLock Fiber-Laser Pierce Blowback DFM Hazard Detection](./docs/kerflock_blowback_dfm.png)
