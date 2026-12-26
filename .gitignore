@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.amplify/
+amplify.local.json
+.secrets/
+.env
+.env.*
+docs/_slide_*.png
+docs/narration_voice.wav
+docs/ambient_bed.wav

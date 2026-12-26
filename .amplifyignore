@@ -1,0 +1,3 @@
+docs/*.mp4
+.agents/
+src/__tests__/
